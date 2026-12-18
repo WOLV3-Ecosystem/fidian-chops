@@ -1,0 +1,22 @@
+/*
+ * THE design-token file (Unified Interface Standard, section 8.5).
+ * Colours, fonts and radii for the public site AND the admin area are defined here and nowhere else.
+ * Values come from the Fidian Chops logo and the approved website.
+ */
+:root {
+    --fc-brand: #e32227;
+    --fc-brand-dark: #c31a1f;
+    --fc-ink: #2a2a2a;
+    --fc-ash: #f1efec;
+    --fc-warm: #fffefd;
+    --fc-gold: #ad830c;
+    --fc-gold-light: #e0b23a;
+    --fc-soft: #5f5f5f;
+    --fc-line: rgb(42 42 42 / 0.14);
+    --fc-ok: #1f7a4d;
+    --fc-warn: #6b5005;
+
+    --fc-font-display: 'Fraunces', Georgia, serif;
+    --fc-font-sans: 'Manrope', system-ui, sans-serif;
+    --fc-font-script: 'Caveat', cursive;
+}

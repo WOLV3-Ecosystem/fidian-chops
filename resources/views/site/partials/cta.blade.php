@@ -1,0 +1,2 @@
+@use('App\Support\SiteContent', 'C')
+<section class="cta" style="padding:0"><img src="{{ C::img(C::gallery()[1]['src'], 1200) }}" alt="" loading="lazy"><div class="wrap"><div><h2>Hungry yet? Your plate is a tap away.</h2><p class="scr">blending taste with creativity...</p></div><button class="btn" type="button" x-data x-on:click="$dispatch('cart-open')">Order now <x-icon name="ar" /></button></div></section>

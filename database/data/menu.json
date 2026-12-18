@@ -1,0 +1,728 @@
+[
+ {
+  "id": "food",
+  "title": "Food and proteins",
+  "items": [
+   {
+    "name": "Fried Rice",
+    "from": 2500
+   },
+   {
+    "name": "Jollof Rice",
+    "from": 2500
+   },
+   {
+    "name": "Jollof Spaghetti",
+    "from": 2500
+   },
+   {
+    "name": "Yamarita",
+    "from": 2500
+   },
+   {
+    "name": "Beans Porridge",
+    "from": 2000
+   },
+   {
+    "name": "Chips and Egg",
+    "from": 3500
+   },
+   {
+    "name": "Plantain",
+    "from": 500
+   },
+   {
+    "name": "Moi-Moi",
+    "from": 1000
+   },
+   {
+    "name": "Semo",
+    "from": 700
+   },
+   {
+    "name": "Eba",
+    "from": 700
+   },
+   {
+    "name": "Pounded Yam",
+    "from": 700
+   },
+   {
+    "name": "Egusi Soup",
+    "from": 1800
+   },
+   {
+    "name": "Vegetable Soup",
+    "from": 1800
+   },
+   {
+    "name": "Bitterleaf Soup",
+    "from": 1800
+   },
+   {
+    "name": "Draw Soup",
+    "from": 1800
+   },
+   {
+    "name": "Pepper Soup",
+    "from": 3500,
+    "to": 4000
+   },
+   {
+    "name": "Chicken",
+    "from": 3000,
+    "to": 5500
+   },
+   {
+    "name": "Turkey Wing",
+    "from": 3500,
+    "to": 6000
+   },
+   {
+    "name": "Boiled Egg",
+    "from": 500
+   },
+   {
+    "name": "Salad",
+    "from": 800
+   },
+   {
+    "name": "Takeaway Pack",
+    "from": 300
+   },
+   {
+    "name": "White Rice",
+    "from": 3000,
+    "branches": [
+     "old-airport",
+     "state-lowcost"
+    ]
+   },
+   {
+    "name": "Fidian Special Rice",
+    "from": 3000,
+    "branches": [
+     "old-airport",
+     "state-lowcost"
+    ]
+   },
+   {
+    "name": "Wheat",
+    "from": 700,
+    "branches": [
+     "old-airport",
+     "state-lowcost"
+    ]
+   },
+   {
+    "name": "Amala",
+    "from": 600,
+    "branches": [
+     "old-airport",
+     "state-lowcost"
+    ]
+   },
+   {
+    "name": "White Okro Soup",
+    "from": 1800,
+    "branches": [
+     "old-airport",
+     "state-lowcost"
+    ]
+   },
+   {
+    "name": "Ewedu Soup",
+    "from": 1400,
+    "branches": [
+     "old-airport",
+     "state-lowcost"
+    ]
+   },
+   {
+    "name": "Goat Meat",
+    "from": 1000,
+    "to": 1500,
+    "branches": [
+     "old-airport",
+     "state-lowcost"
+    ]
+   },
+   {
+    "name": "Cow Leg",
+    "from": 3500,
+    "branches": [
+     "old-airport",
+     "state-lowcost"
+    ]
+   },
+   {
+    "name": "Pomo",
+    "from": 1000,
+    "branches": [
+     "old-airport",
+     "state-lowcost"
+    ]
+   },
+   {
+    "name": "Assorted Meat",
+    "from": 1000,
+    "branches": [
+     "old-airport",
+     "state-lowcost"
+    ]
+   },
+   {
+    "name": "Chinese Fried Rice",
+    "from": 3500,
+    "branches": [
+     "old-airport"
+    ]
+   },
+   {
+    "name": "Chinese Fried Rice",
+    "from": 3000,
+    "branches": [
+     "state-lowcost"
+    ]
+   },
+   {
+    "name": "Fish",
+    "from": 2000,
+    "to": 4000,
+    "branches": [
+     "old-airport",
+     "state-lowcost"
+    ]
+   },
+   {
+    "name": "Fish",
+    "from": 2000,
+    "to": 3500,
+    "branches": [
+     "jenta-mekeri"
+    ]
+   },
+   {
+    "name": "Beef",
+    "from": 1500,
+    "to": 2000,
+    "branches": [
+     "old-airport",
+     "state-lowcost"
+    ]
+   },
+   {
+    "name": "Beef",
+    "from": 1000,
+    "to": 2000,
+    "branches": [
+     "jenta-mekeri"
+    ]
+   },
+   {
+    "name": "Indomie and Egg",
+    "from": 1700,
+    "to": 2000,
+    "branches": [
+     "jenta-mekeri"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "drinks",
+  "title": "Drinks and dairy",
+  "items": [
+   {
+    "name": "Tea with Milk",
+    "from": 2000
+   },
+   {
+    "name": "Americano",
+    "from": 2000
+   },
+   {
+    "name": "Cappuccino",
+    "from": 2500
+   },
+   {
+    "name": "Black Coffee",
+    "from": 1500
+   },
+   {
+    "name": "Flavour Tea",
+    "from": 1500
+   },
+   {
+    "name": "Ginger Tea",
+    "from": 1500
+   },
+   {
+    "name": "Hot Chocolate Tea",
+    "from": 2500
+   },
+   {
+    "name": "Arabian Tea",
+    "from": 2500,
+    "to": 4800
+   },
+   {
+    "name": "Smoothie",
+    "from": 3000
+   },
+   {
+    "name": "Milkshake",
+    "from": 3000
+   },
+   {
+    "name": "Zobo",
+    "from": 1000
+   },
+   {
+    "name": "Orange Juice",
+    "from": 2200
+   },
+   {
+    "name": "Pineapple Juice",
+    "from": 2800
+   },
+   {
+    "name": "Watermelon Juice",
+    "from": 2200
+   },
+   {
+    "name": "Dabino Milk (50cl to 1L)",
+    "from": 2200,
+    "to": 3400
+   },
+   {
+    "name": "Farm Fresh Yoghurt (1L)",
+    "from": 1500,
+    "to": 5500
+   },
+   {
+    "name": "Country Yoghurt (Fura)",
+    "from": 2500,
+    "to": 4000
+   },
+   {
+    "name": "Hollandia Yoghurt",
+    "from": 1200,
+    "to": 2500
+   },
+   {
+    "name": "Chi Exotic / Active",
+    "from": 1000,
+    "to": 2000
+   },
+   {
+    "name": "Sosa Drink",
+    "from": 700,
+    "to": 1800
+   },
+   {
+    "name": "5Alive",
+    "from": 1800
+   },
+   {
+    "name": "Coca-Cola (Plastic)",
+    "from": 700
+   },
+   {
+    "name": "Coca-Cola (Can)",
+    "from": 800
+   },
+   {
+    "name": "Water",
+    "from": 300
+   },
+   {
+    "name": "Fearless",
+    "from": 600
+   },
+   {
+    "name": "Malt",
+    "from": 1000
+   },
+   {
+    "name": "Fayrouz",
+    "from": 800
+   },
+   {
+    "name": "C-Way",
+    "from": 700
+   },
+   {
+    "name": "Schweppes",
+    "from": 700,
+    "to": 800
+   },
+   {
+    "name": "Supreme Ice Cream",
+    "from": 800,
+    "to": 11000
+   },
+   {
+    "name": "Elpoyo Ice Cream",
+    "from": 1000,
+    "to": 4000
+   },
+   {
+    "name": "PO Boy Ice Cream",
+    "from": 1600,
+    "to": 11000
+   },
+   {
+    "name": "Frosty Bite Ice Cream",
+    "from": 1000,
+    "to": 8000
+   },
+   {
+    "name": "Fan Ice Cream",
+    "from": 600,
+    "to": 9000
+   },
+   {
+    "name": "Mocktail",
+    "from": 3000,
+    "branches": [
+     "old-airport",
+     "state-lowcost"
+    ]
+   },
+   {
+    "name": "Sugarcane Juice",
+    "from": 2000,
+    "branches": [
+     "old-airport",
+     "state-lowcost"
+    ]
+   },
+   {
+    "name": "Hillside Yoghurt (1L)",
+    "from": 1500,
+    "to": 4000,
+    "branches": [
+     "old-airport",
+     "state-lowcost"
+    ]
+   },
+   {
+    "name": "Milkyway Yoghurt",
+    "from": 2000,
+    "branches": [
+     "old-airport",
+     "state-lowcost"
+    ]
+   },
+   {
+    "name": "Fan Yogo Yoghurt",
+    "from": 1000,
+    "branches": [
+     "old-airport",
+     "state-lowcost"
+    ]
+   },
+   {
+    "name": "Peak Yoghurt",
+    "from": 1200,
+    "to": 2500,
+    "branches": [
+     "old-airport",
+     "state-lowcost"
+    ]
+   },
+   {
+    "name": "Smoove",
+    "from": 500,
+    "branches": [
+     "old-airport",
+     "state-lowcost"
+    ]
+   },
+   {
+    "name": "Zizou",
+    "from": 500,
+    "branches": [
+     "old-airport",
+     "state-lowcost"
+    ]
+   },
+   {
+    "name": "Monster",
+    "from": 1500,
+    "branches": [
+     "old-airport",
+     "state-lowcost"
+    ]
+   },
+   {
+    "name": "Zayith Greek Yoghurt",
+    "from": 5500,
+    "branches": [
+     "old-airport"
+    ]
+   },
+   {
+    "name": "Supercow Yoghurt",
+    "from": 1500,
+    "to": 5500,
+    "branches": [
+     "state-lowcost"
+    ]
+   },
+   {
+    "name": "Ribena / Lucozade",
+    "from": 1100,
+    "branches": [
+     "state-lowcost"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "cakes",
+  "title": "Cakes and snacks",
+  "items": [
+   {
+    "name": "Burger",
+    "from": 3500
+   },
+   {
+    "name": "Burger Combo",
+    "from": 6500
+   },
+   {
+    "name": "Medium Pizza",
+    "from": 11000
+   },
+   {
+    "name": "Large Pizza",
+    "from": 15000
+   },
+   {
+    "name": "Chicken Shawarma (Regular)",
+    "from": 4500
+   },
+   {
+    "name": "Chicken Shawarma with Sausage",
+    "from": 5000
+   },
+   {
+    "name": "Chicken Shawarma with Cheese",
+    "from": 5000
+   },
+   {
+    "name": "Chicken Shawarma with Sausage and Cheese",
+    "from": 5500
+   },
+   {
+    "name": "Beef Shawarma (Regular)",
+    "from": 4000
+   },
+   {
+    "name": "Beef Shawarma with Sausage",
+    "from": 4500
+   },
+   {
+    "name": "Beef Shawarma with Cheese",
+    "from": 4500
+   },
+   {
+    "name": "Beef Shawarma with Sausage and Cheese",
+    "from": 5000
+   },
+   {
+    "name": "Meat Pie",
+    "from": 1800
+   },
+   {
+    "name": "Fish Pie",
+    "from": 1600
+   },
+   {
+    "name": "Sausage Roll",
+    "from": 1000
+   },
+   {
+    "name": "Samosa",
+    "from": 300
+   },
+   {
+    "name": "Spring Roll",
+    "from": 300
+   },
+   {
+    "name": "Small Chops",
+    "from": 1800
+   },
+   {
+    "name": "Puff Puff Pack",
+    "from": 4000
+   },
+   {
+    "name": "Chin Chin",
+    "from": 2000,
+    "to": 10000
+   },
+   {
+    "name": "Doughnut",
+    "from": 500
+   },
+   {
+    "name": "Milky Doughnut",
+    "from": 1800
+   },
+   {
+    "name": "Waffles",
+    "from": 1200
+   },
+   {
+    "name": "Cookies",
+    "from": 1000
+   },
+   {
+    "name": "Prawn Crackers",
+    "from": 300
+   },
+   {
+    "name": "Popcorn",
+    "from": 800,
+    "to": 2200
+   },
+   {
+    "name": "Chiki Peanut Snack",
+    "from": 1500,
+    "to": 2500
+   },
+   {
+    "name": "Big Toast Bread",
+    "from": 2000
+   },
+   {
+    "name": "Small Toast Bread",
+    "from": 1500
+   },
+   {
+    "name": "Butter Bread",
+    "from": 1500
+   },
+   {
+    "name": "Coconut Bread",
+    "from": 1500
+   },
+   {
+    "name": "Wheat Bread",
+    "from": 1000
+   },
+   {
+    "name": "Burger Bread",
+    "from": 300
+   },
+   {
+    "name": "Cupcake (Uniced)",
+    "from": 700
+   },
+   {
+    "name": "Cupcake (Iced)",
+    "from": 1000
+   },
+   {
+    "name": "Mini Cake",
+    "from": 12000
+   },
+   {
+    "name": "Cake Loaf",
+    "from": 4000
+   },
+   {
+    "name": "Cake Slices",
+    "from": 4500
+   },
+   {
+    "name": "6-inch cake, 1 layer",
+    "from": 15000
+   },
+   {
+    "name": "8-inch cake, 1 layer",
+    "from": 20000
+   },
+   {
+    "name": "10-inch cake, 1 layer",
+    "from": 25000
+   },
+   {
+    "name": "6-inch cake, 2 layers",
+    "from": 25000
+   },
+   {
+    "name": "8-inch cake, 2 layers",
+    "from": 35000
+   },
+   {
+    "name": "10-inch cake, 2 layers",
+    "from": 45000
+   },
+   {
+    "name": "Chicken Pie",
+    "from": 1800,
+    "branches": [
+     "old-airport",
+     "state-lowcost"
+    ]
+   },
+   {
+    "name": "Jumbo Toast Bread",
+    "from": 3000,
+    "branches": [
+     "old-airport",
+     "state-lowcost"
+    ]
+   },
+   {
+    "name": "Sandwich",
+    "from": 1500,
+    "branches": [
+     "old-airport",
+     "state-lowcost"
+    ]
+   },
+   {
+    "name": "Sandwich",
+    "from": 1000,
+    "branches": [
+     "jenta-mekeri"
+    ]
+   },
+   {
+    "name": "Cinnamon Roll",
+    "from": 2000,
+    "branches": [
+     "old-airport",
+     "state-lowcost"
+    ]
+   },
+   {
+    "name": "Cinnamon Roll",
+    "from": 1800,
+    "branches": [
+     "jenta-mekeri"
+    ]
+   },
+   {
+    "name": "Egg Roll",
+    "from": 700,
+    "branches": [
+     "jenta-mekeri"
+    ]
+   },
+   {
+    "name": "Jam Doughnut",
+    "from": 1000,
+    "branches": [
+     "state-lowcost"
+    ]
+   }
+  ]
+ }
+]

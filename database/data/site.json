@@ -1,0 +1,169 @@
+{
+ "site": {
+  "email": "support@fidianchops.com",
+  "location": "Jos, Plateau State, Nigeria",
+  "social": {
+   "instagram": "https://www.instagram.com/fidianchops",
+   "tiktok": "https://www.tiktok.com/@fidianchops",
+   "x": "https://x.com/AndFidian",
+   "facebook": "https://www.facebook.com/diana.gabkwet"
+  }
+ },
+ "branches": [
+  {
+   "id": "old-airport",
+   "name": "Old Airport Branch, Jos",
+   "short": "Old Airport",
+   "area": "Old Airport, Jos",
+   "address": "Besides Lutheran Church, Old Airport, Jos, Nigeria",
+   "phone": "+234 806 243 9171",
+   "phoneHref": "tel:+2348062439171",
+   "whatsapp": "2349056935975",
+   "mapsEmbed": "https://www.google.com/maps?q=Besides%20Lutheran%20Church%2C%20Old%20Airport%2C%20Jos%2C%20Nigeria&output=embed",
+   "directions": "https://www.google.com/maps/search/?api=1&query=Besides%20Lutheran%20Church%2C%20Old%20Airport%2C%20Jos%2C%20Nigeria"
+  },
+  {
+   "id": "state-lowcost",
+   "name": "State Lowcost Branch, Jos",
+   "short": "State Lowcost",
+   "area": "State Lowcost, Jos",
+   "address": "No. 83/84 POWA Shops by Rantiya Divisional Police Headquarters, Jos Plateau, Nigeria",
+   "phone": "+234 814 924 0976",
+   "phoneHref": "tel:+2348149240976",
+   "whatsapp": "2347015088362",
+   "mapsEmbed": "https://www.google.com/maps?q=POWA%20Shops%20by%20Rantiya%20Divisional%20Police%20Headquarters%2C%20Jos%20Plateau%2C%20Nigeria&output=embed",
+   "directions": "https://www.google.com/maps/search/?api=1&query=No.%2083%2F84%20POWA%20Shops%20by%20Rantiya%20Divisional%20Police%20Headquarters%2C%20Jos%20Plateau%2C%20Nigeria"
+  },
+  {
+   "id": "jenta-mekeri",
+   "name": "Jenta Mekeri Branch, Jos",
+   "short": "Jenta Mekeri",
+   "area": "Jenta Mekeri, Jos",
+   "address": "POWA Shop by Jenta Mekeri Junction along J.D Gomwalk Road, Jos Plateau, Nigeria",
+   "phone": "+234 901 819 2141",
+   "phoneHref": "tel:+2349018192141",
+   "whatsapp": "2347079339754",
+   "mapsEmbed": "https://www.google.com/maps?q=POWA%20Shop%20by%20Jenta%20Mekeri%20Junction%20along%20J.D%20Gomwalk%20road%2C%20Jos%20Plateau%20Nigeria&output=embed",
+   "directions": "https://www.google.com/maps/search/?api=1&query=POWA%20Shop%20by%20Jenta%20Mekeri%20Junction%20along%20J.D%20Gomwalk%20road%2C%20Jos%20Plateau%20Nigeria"
+  }
+ ],
+ "why": [
+  {
+   "title": "Freshly Prepared Meals",
+   "line": "Jollof, swallow, soups and grills cooked through the day — not reheated from yesterday.",
+   "icon": "pot"
+  },
+  {
+   "title": "High Quality Ingredients",
+   "line": "Rice, beans, meats and vegetables chosen with care before anything reaches the pot.",
+   "icon": "leaf"
+  },
+  {
+   "title": "Fast & Friendly Service",
+   "line": "Warm welcomes and quick plates, whether you are eating in, taking away or ordering delivery.",
+   "icon": "bell"
+  },
+  {
+   "title": "Clean & Hygienic Environment",
+   "line": "Tidy kitchens and dining spaces, at every branch, every day.",
+   "icon": "shield"
+  },
+  {
+   "title": "Affordable Pricing",
+   "line": "Honest prices for real portions, from a plate of plantain to a full rice and chicken.",
+   "icon": "tag"
+  },
+  {
+   "title": "Multiple Branch Locations",
+   "line": "Old Airport, State Lowcost and Jenta Mekeri, all serving the same menu in Jos.",
+   "icon": "pin"
+  }
+ ],
+ "services": [
+  {
+   "name": "Food",
+   "line": "Rice plates, swallow with egusi, vegetable or draw soup, grills and proteins — eaten in, taken away or delivered.",
+   "hasForm": false
+  },
+  {
+   "name": "Cafe",
+   "line": "Coffee, teas, smoothies, milkshakes, juices and ice cream to sit with any time of day.",
+   "hasForm": false
+  },
+  {
+   "name": "Cakes",
+   "line": "From cupcakes to two-layer celebration cakes in 6, 8 and 10 inch sizes.",
+   "hasForm": false
+  },
+  {
+   "name": "Confectionery",
+   "line": "Pies, doughnuts, chin chin, fresh breads and small chops.",
+   "hasForm": false
+  },
+  {
+   "name": "Catering Services",
+   "line": "Tell us your date and number of guests and we will reply on WhatsApp.",
+   "hasForm": true
+  },
+  {
+   "name": "Conference Hall",
+   "line": "Tell us your date and number of guests and we will reply on WhatsApp.",
+   "hasForm": true
+  }
+ ],
+ "images": {
+  "hero": "https://res.cloudinary.com/dncteewwl/image/upload/v1775890119/fidian-main-bg-image_xsgo1p.jpg",
+  "gallery": [
+   {
+    "src": "https://res.cloudinary.com/dncteewwl/image/upload/v1781189970/1000605015_ekisth.jpg",
+    "alt": "A plate of Fidian Chops jollof rice and grilled chicken with a side of salad"
+   },
+   {
+    "src": "https://res.cloudinary.com/dncteewwl/image/upload/v1781189969/1000604995_jwmjpg.jpg",
+    "alt": "Fidian Chops fried rice served with a golden grilled chicken quarter"
+   },
+   {
+    "src": "https://res.cloudinary.com/dncteewwl/image/upload/v1781189968/1000604981_ryjeqm.jpg",
+    "alt": "Grilled chicken and rice plated fresh at the Fidian Chops kitchen"
+   },
+   {
+    "src": "https://res.cloudinary.com/dncteewwl/image/upload/v1776858741/IMG_5156_qr85tu.jpg",
+    "alt": "Fidian Chops food spread with rice, proteins and sides on a table"
+   },
+   {
+    "src": "https://res.cloudinary.com/dncteewwl/image/upload/v1776858741/IMG_4013_pcmamq.jpg",
+    "alt": "Close-up of a Fidian Chops dish ready to serve"
+   },
+   {
+    "src": "https://res.cloudinary.com/dncteewwl/image/upload/v1776858741/IMG_4012_r0nvcs.jpg",
+    "alt": "Grilled meat and sides from the Fidian Chops grill"
+   },
+   {
+    "src": "https://res.cloudinary.com/dncteewwl/image/upload/v1781189968/1000604986_etuapd.jpg",
+    "alt": "Fidian Chops meal with rice, plantain and chicken"
+   },
+   {
+    "src": "https://res.cloudinary.com/dncteewwl/image/upload/v1781189972/DSC_7613_evcg8h.jpg",
+    "alt": "A Fidian Chops plate of jollof rice with grilled chicken and vegetables"
+   },
+   {
+    "src": "https://res.cloudinary.com/dncteewwl/image/upload/v1781189974/DSC_7625_kahlkh.jpg",
+    "alt": "Fidian Chops fried rice, chicken and salad in a takeaway-ready bowl"
+   },
+   {
+    "src": "https://res.cloudinary.com/dncteewwl/image/upload/v1781189972/DSC_7633_llaxs9.jpg",
+    "alt": "Fidian Chops grilled chicken and rice served hot"
+   }
+  ],
+  "videos": [
+   {
+    "src": "https://res.cloudinary.com/dncteewwl/video/upload/v1776859770/2C680186-38E8-45DB-BFC1-5A9D7F5D61AC_yzbhxu.mp4",
+    "label": "A meal at Fidian Chops"
+   },
+   {
+    "src": "https://res.cloudinary.com/dncteewwl/video/upload/f_mp4/v1776859792/IMG_4682_e54lqm.mov",
+    "label": "Around the Fidian Chops kitchen"
+   }
+  ]
+ }
+}

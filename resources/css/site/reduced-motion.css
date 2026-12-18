@@ -1,0 +1,2 @@
+/* reduced-motion: switches off animation for visitors who ask their device for less motion */
+@media(prefers-reduced-motion:reduce){.hero .wrap>*,.pg{animation:none!important}*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.rv{opacity:1;transform:none}}

@@ -1,0 +1,34 @@
+@import 'tailwindcss';
+@import './tokens.css';
+
+/* Tailwind reads the shared tokens (tokens.css); the admin area is styled with utilities such as bg-brand and text-ink. */
+@theme inline {
+    --color-brand: var(--fc-brand);
+    --color-brand-dark: var(--fc-brand-dark);
+    --color-ink: var(--fc-ink);
+    --color-ash: var(--fc-ash);
+    --color-warm: var(--fc-warm);
+    --color-gold: var(--fc-gold);
+    --color-gold-light: var(--fc-gold-light);
+    --color-soft: var(--fc-soft);
+    --color-line: var(--fc-line);
+    --color-ok: var(--fc-ok);
+    --color-warn: var(--fc-warn);
+    --font-display: var(--fc-font-display);
+    --font-sans: var(--fc-font-sans);
+    --font-script: var(--fc-font-script);
+}
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source '../views';
+
+@layer base {
+    body { @apply bg-warm text-ink font-sans antialiased; }
+    h1, h2, h3 { @apply font-display font-normal tracking-tight; }
+    :focus-visible { @apply outline-3 outline-offset-2 outline-brand; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation: none !important; transition: none !important; }
+}
